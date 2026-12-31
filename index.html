@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Share Average Calculator – Average Stock Price Calculator</title>
+<title>Stock Average Calculator – Average Stock Price Calculator</title>
 <meta name="description" content="Calculate average share price from multiple buys. Enter quantity and buy price for each purchase to get total shares, total invested amount and average price.">
 <style>
 :root{--blue:#0b5fff;--navy:#071b3a;--bg:#eef4ff;--card:#fff;--text:#10233f;--muted:#5b6b82;--border:#d7e3f5;--green:#087f5b;--red:#c92a2a}
@@ -38,7 +38,7 @@ button{border:0;border-radius:14px;padding:14px 18px;font-size:16px;font-weight:
 <body>
 <header class="top-menu">
 <nav class="top-menu-inner" aria-label="Top menu">
-<a class="brand" href="#calculator">Share Average Calculator</a>
+<a class="brand" href="#calculator">Stock Average Calculator</a>
 <button class="hamburger" id="menuButton" type="button" aria-label="Open menu" aria-controls="sideDrawer" aria-expanded="false"><span></span><span></span><span></span></button>
 </nav>
 </header>
@@ -46,7 +46,7 @@ button{border:0;border-radius:14px;padding:14px 18px;font-size:16px;font-weight:
 <aside class="drawer" id="sideDrawer" aria-label="Calculator menu" aria-hidden="true">
 <div class="drawer-head"><div class="drawer-title">Calculators</div><button class="drawer-close" id="drawerClose" type="button" aria-label="Close menu">×</button></div>
 <nav class="drawer-menu" aria-label="Calculator tools">
-<a class="drawer-item active" href="#calculator" aria-current="page">Share Average Calculator</a>
+<a class="drawer-item active" href="#calculator" aria-current="page">Stock Average Calculator</a><a class="drawer-item" href="https://stockaverage.github.io/stock-fundamental-analysis/">Stock Fundamental Analysis</a>
 <span class="drawer-item disabled" aria-disabled="true">Stock Profit/Loss Calculator <span class="soon">Soon</span></span>
 <span class="drawer-item disabled" aria-disabled="true">SIP Calculator <span class="soon">Soon</span></span>
 <span class="drawer-item disabled" aria-disabled="true">Percentage Calculator <span class="soon">Soon</span></span>
@@ -64,7 +64,7 @@ button{border:0;border-radius:14px;padding:14px 18px;font-size:16px;font-weight:
 <main>
 <section class="hero">
 <div>
-<h1>Share Average Calculator</h1>
+<h1>Stock Average Calculator</h1>
 <p>Calculate your average stock price when you buy shares at different prices. Simple average of prices is wrong when quantities are different.</p>
 </div>
 <svg class="hero-illustration" viewBox="0 0 360 280" role="img" aria-label="Illustration of a calculator showing average share price of 180 rupees beside a rising share chart">
@@ -85,7 +85,7 @@ button{border:0;border-radius:14px;padding:14px 18px;font-size:16px;font-weight:
 <rect x="214" y="218" width="96" height="16" rx="8" fill="#34d399"/>
 </svg>
 </section>
-<section class="card" id="calculator" aria-label="Share average calculator">
+<section class="card" id="calculator" aria-label="Stock Average Calculator">
 <div id="rows"></div>
 <button class="secondary" id="addRow" type="button">+ Add Another Buy</button>
 <button class="primary" id="calculate" type="button">Calculate Average Price</button>
