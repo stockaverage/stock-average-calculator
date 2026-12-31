@@ -7,8 +7,13 @@
 <meta name="description" content="Calculate average share price from multiple buys. Enter quantity and buy price for each purchase to get total shares, total invested amount and average price.">
 <style>
 :root{--blue:#0b5fff;--navy:#071b3a;--bg:#eef4ff;--card:#fff;--text:#10233f;--muted:#5b6b82;--border:#d7e3f5;--green:#087f5b;--red:#c92a2a}
-*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:linear-gradient(180deg,#dbeafe,var(--bg));color:var(--text)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:linear-gradient(180deg,#dbeafe,var(--bg));color:var(--text)}
 main{max-width:940px;margin:0 auto;padding:28px 16px 48px}
+.top-menu{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--border);box-shadow:0 6px 20px rgba(16,35,63,.06)}
+.top-menu-inner{max-width:940px;margin:0 auto;padding:14px 16px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}
+.brand{font-weight:900;color:var(--navy);text-decoration:none;font-size:18px}
+.menu-links{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}.menu-links a{color:var(--navy);text-decoration:none;font-weight:700;padding:8px 12px;border-radius:999px}.menu-links a:hover{background:#e7f0ff;color:var(--blue)}
+section,footer,h2{scroll-margin-top:84px}
 .hero{background:linear-gradient(135deg,var(--navy),#123a7d);color:#fff;border-radius:24px;padding:30px 24px;box-shadow:0 18px 45px rgba(7,27,58,.22)}
 .hero h1{margin:0 0 10px;font-size:clamp(30px,6vw,52px);line-height:1.05}.hero p{margin:0;color:#dbeafe;font-size:18px;line-height:1.55}
 .card{background:var(--card);border:1px solid var(--border);border-radius:22px;padding:24px;margin-top:20px;box-shadow:0 12px 32px rgba(16,35,63,.08)}
@@ -19,16 +24,27 @@ button{border:0;border-radius:14px;padding:14px 18px;font-size:16px;font-weight:
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}.metric{background:#f8fafc;border:1px solid var(--border);border-radius:16px;padding:16px}.metric span{display:block;color:var(--muted);font-size:14px;margin-bottom:6px}.metric b{font-size:22px}
 .small{color:var(--muted);line-height:1.6}.formula{background:#f8fafc;border:1px dashed #93c5fd;border-radius:16px;padding:16px;font-weight:700}
 .social{text-align:center}.social h2{margin:0 0 16px}.social-links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}.social-links a{display:inline-block;padding:12px 22px;border-radius:999px;background:var(--blue);color:#fff;font-weight:800;text-decoration:none}.social-links a:hover{background:var(--navy)}
-@media(max-width:700px){.row,.grid{grid-template-columns:1fr}.hero,.card{padding:20px}}
+@media(max-width:700px){.row,.grid{grid-template-columns:1fr}.hero,.card{padding:20px}.top-menu-inner{justify-content:center;text-align:center}.menu-links{justify-content:center}}
 </style>
 </head>
 <body>
+<header class="top-menu">
+<nav class="top-menu-inner" aria-label="Top menu">
+<a class="brand" href="#calculator">Share Average Calculator</a>
+<div class="menu-links">
+<a href="#calculator">Calculator</a>
+<a href="#formula">Formula</a>
+<a href="#decision-rule">Decision Rule</a>
+<a href="#follow">Follow</a>
+</div>
+</nav>
+</header>
 <main>
 <section class="hero">
 <h1>Share Average Calculator</h1>
 <p>Calculate your average stock price when you buy shares at different prices. Simple average of prices is wrong when quantities are different.</p>
 </section>
-<section class="card" aria-label="Share average calculator">
+<section class="card" id="calculator" aria-label="Share average calculator">
 <div id="rows"></div>
 <button class="secondary" id="addRow" type="button">+ Add Another Buy</button>
 <button class="primary" id="calculate" type="button">Calculate Average Price</button>
@@ -40,16 +56,16 @@ button{border:0;border-radius:14px;padding:14px 18px;font-size:16px;font-weight:
 </div>
 <p class="small">Brokerage, STT, GST, exchange charges, stamp duty and DP charges are not included. Check your broker contract note for exact cost.</p>
 </section>
-<section class="card">
+<section class="card" id="formula">
 <h2>Formula</h2>
 <p class="formula">Average price = total invested amount ÷ total shares</p>
 <p class="small">Example: Buy 100 shares at ₹200 and 100 shares at ₹160. Total invested = ₹20,000 + ₹16,000 = ₹36,000. Total shares = 200. Average price = ₹36,000 ÷ 200 = ₹180.</p>
 <p class="small">But if quantities differ, simple price average fails. Buy 10 shares at ₹200 and 100 shares at ₹160. Total invested = ₹2,000 + ₹16,000 = ₹18,000. Total shares = 110. Average price = ₹163.64, not ₹180.</p>
-<h2>Decision rule</h2>
+<h2 id="decision-rule">Decision rule</h2>
 <p class="small">Averaging down reduces average price, but it increases total money at risk. Before adding more shares, write the reason, maximum allocation, sell/review condition and loss limit. Lower average price does not make a weak company good.</p>
 <p class="small">Education only. Not investment advice.</p>
 </section>
-<footer class="card social">
+<footer class="card social" id="follow">
 <h2>Follow Pavan Padghan</h2>
 <div class="social-links">
 <a href="https://www.linkedin.com/in/pavan-padghan" target="_blank" rel="noopener">LinkedIn</a>
