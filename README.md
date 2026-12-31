@@ -28,7 +28,7 @@ Education only. Not investment advice.
 
 ## Publish on GitHub Pages
 
-1. Create a public repository named share-average-calculator.
+1. Create a public repository named stock-average-calculator.
 2. Upload index.html and README.md.
 3. Open Settings > Pages.
 4. Select branch main and folder /root.
@@ -36,4 +36,4 @@ Education only. Not investment advice.
 
 Public URL format:
 
-https://stockaverage.github.io/share-average-calculator/
+https://stockaverage.github.io/stock-average-calculator/
