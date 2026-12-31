@@ -1,4 +1,4 @@
-# Share Average Calculator
+# Stock Average Calculator
 
 Original average stock price calculator.
 
@@ -36,4 +36,4 @@ Education only. Not investment advice.
 
 Public URL format:
 
-https://YOUR-USERNAME.github.io/share-average-calculator/
+https://stockaverage.github.io/share-average-calculator/
