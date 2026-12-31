@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stockaverage.github.io/stock-average-calculator/sitemap.xml
+
+
